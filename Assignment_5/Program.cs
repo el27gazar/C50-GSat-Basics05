@@ -15,9 +15,18 @@
 //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
 //Why ?
 
+//Book book = new Book();
+//Console.WriteLine(book.copiesInStock);
+//// means the member is accessible from any code inside the same assembly
+
+#endregion
+
+#region Question 3
+//Add a public string Title; field to Book. Set it and print it from Main.
+
 Book book = new Book();
-Console.WriteLine(book.copiesInStock);
-// means the member is accessible from any code inside the same assembly
+book.Title = "gazar..";
+Console.WriteLine(book.Title);
 
 #endregion
 
@@ -26,4 +35,5 @@ class Book
     private string password = "secret";
     internal int copiesInStock = 5;
 
+    public string Title;
 }
