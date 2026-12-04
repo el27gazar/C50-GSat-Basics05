@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using Microsoft.VisualBasic;
 
 Console.WriteLine("El Gazar");
 
@@ -85,9 +86,18 @@ Console.WriteLine("El Gazar");
 //Q8. Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
 //print the result.
 
-string genreText = "Science";
-Console.WriteLine(Enum.Parse(typeof(Genre),genreText));
+//string genreText = "Science";
+//Console.WriteLine(Enum.Parse(typeof(Genre),genreText));
 
+#endregion
+
+#region Question 9
+//Q9. Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+//attempt the conversion.Print "Unknown genre" if it fails.
+
+string genreText = "Mystery";
+string result= Enum.TryParse(genreText, out Genre genre) ? genre.ToString() : "Unknown genre";
+Console.WriteLine(result);
 #endregion
 class Book
 {
