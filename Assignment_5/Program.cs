@@ -36,15 +36,28 @@
 
 
 
+//Book book = new Book();
+//book.genre = Genre.Science;
+//Console.WriteLine(book.genre);
+//enum Genre
+//{
+//    Fiction,
+//    NonFiction,
+//    Science
+//}
+
+#endregion
+
+#region Question 5
+//Q5. Using the Genre enum above, print the underlying int value of
+//Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+
 Book book = new Book();
-book.genre = Genre.Science;
-Console.WriteLine(book.genre);
-enum Genre
+for (int i = 0; i < 3; i++)
 {
-    Fiction,
-    NonFiction,
-    Science
+    Console.WriteLine((int)(Genre)i);
 }
+
 #endregion
 
 class Book
@@ -55,5 +68,12 @@ class Book
     public string Title;
 
     public Genre genre;
+
 }
 
+enum Genre
+{
+    Fiction,
+    NonFiction,
+    Science
+}
