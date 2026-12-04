@@ -52,7 +52,6 @@
 //Q5. Using the Genre enum above, print the underlying int value of
 //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
 
-Book book = new Book();
 for (int i = 0; i < 3; i++)
 {
     Console.WriteLine((int)(Genre)i);
