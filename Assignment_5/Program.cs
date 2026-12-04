@@ -1,4 +1,6 @@
-﻿Console.WriteLine("El Gazar");
+﻿using System.Drawing;
+
+Console.WriteLine("El Gazar");
 
 
 #region Question 1
@@ -72,12 +74,21 @@
 #region Question 7
 //Q7. Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 
-Genre genre = Genre.Fiction;
-string genreString = genre.ToString();
-Console.WriteLine(genreString);
+//Genre genre = Genre.Fiction;
+//string genreString = genre.ToString();
+//Console.WriteLine(genreString);
 
 #endregion
 
+
+#region Question 8
+//Q8. Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+//print the result.
+
+string genreText = "Science";
+Console.WriteLine(Enum.Parse(typeof(Genre),genreText));
+
+#endregion
 class Book
 {
     private string password = "secret";
